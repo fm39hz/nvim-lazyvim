@@ -92,5 +92,5 @@
   "vim-tmux-navigator": { "branch": "master", "commit": "fb217852efb294a50a10507fc8d53709696b6e23" },
   "which-key.nvim": { "branch": "main", "commit": "3aab2147e74890957785941f0c1ad87d0a44c15a" },
   "yanky.nvim": { "branch": "main", "commit": "edcbe0f6d693b9e7860626094f886a2d79cfe63b" },
-  "yazi.nvim": { "branch": "main", "commit": "edb8d0563690b931fb9c3dfdee9d15c6b7a607a7" }
+  "yazi.nvim": { "branch": "main", "commit": "91bce34d9ce0df03d0e0ef67c243422de83f8ea6" }
 }
