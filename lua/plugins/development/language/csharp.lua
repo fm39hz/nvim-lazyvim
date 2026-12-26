@@ -76,7 +76,7 @@ return {
 				"github:Crashdummyy/mason-registry",
 			}
 			opts.ensure_installed = opts.ensure_installed or {}
-			vim.list_extend(opts.ensure_installed, { "netcoredbg", "csharpier", "roslyn" })
+			vim.list_extend(opts.ensure_installed, { "netcoredbg", "roslyn" })
 		end,
 	},
 

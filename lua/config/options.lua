@@ -18,3 +18,6 @@ vim.opt.foldlevelstart = 99
 vim.opt.shellcmdflag = "-c"
 vim.opt.shellquote = ""
 vim.opt.shellxquote = ""
+
+-- lazyvim
+vim.g.lazyvim_lua_lsp = "emmylua_ls"
